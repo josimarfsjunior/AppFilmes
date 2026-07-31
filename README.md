@@ -1,97 +1,101 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+Este é um novo projeto [**React Native**](https://reactnative.dev), inicializado utilizando o [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
-# Getting Started
+# Primeiros Passos
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+> **Nota**: Certifique-se de ter concluído o guia de [Configuração do Ambiente](https://reactnative.dev/docs/set-up-your-environment) antes de prosseguir.
 
-## Step 1: Start Metro
+## Passo 1: Iniciar o Metro
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+Primeiro, você precisará executar o **Metro**, a ferramenta de build JavaScript para React Native.
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+Para iniciar o servidor de desenvolvimento do Metro, execute o seguinte comando a partir da raiz do seu projeto React Native:
 
 ```sh
-# Using npm
+# Usando npm
 npm start
 
-# OR using Yarn
+# OU usando Yarn
 yarn start
 ```
 
-## Step 2: Build and run your app
+## Passo 2: Compilar e executar seu aplicativo
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+Com o Metro em execução, abra uma nova janela ou aba de terminal na raiz do seu projeto React Native e use um dos comandos a seguir para compilar e executar seu aplicativo Android ou iOS:
 
 ### Android
 
 ```sh
-# Using npm
+# Usando npm
 npm run android
 
-# OR using Yarn
+# OU usando Yarn
 yarn android
 ```
 
 ### iOS
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+Para iOS, lembre-se de instalar as dependências do CocoaPods (isso só precisa ser feito no primeiro clone ou após atualizar dependências nativas).
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Na primeira vez que criar um novo projeto, execute o bundler do Ruby para instalar o próprio CocoaPods:
 
 ```sh
 bundle install
 ```
 
-Then, and every time you update your native dependencies, run:
+Em seguida, e sempre que atualizar suas dependências nativas, execute:
 
 ```sh
 bundle exec pod install
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+Para mais informações, visite o [guia de primeiros passos do CocoaPods](https://guides.cocoapods.org/using/getting-started.html).
 
 ```sh
-# Using npm
+# Usando npm
 npm run ios
 
-# OR using Yarn
+# OU usando Yarn
 yarn ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+Se tudo estiver configurado corretamente, você deverá ver seu novo aplicativo em execução no Emulador Android, no Simulador iOS ou no seu dispositivo conectado.
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+Esta é uma maneira de executar seu aplicativo — você também pode compilá-lo diretamente pelo Android Studio ou Xcode.
 
-## Step 3: Modify your app
+## Passo 3: Modificar seu aplicativo
 
-Now that you have successfully run the app, let's make changes!
+Agora que você executou o aplicativo com sucesso, vamos fazer algumas alterações!
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+Abra o arquivo `App.js` no editor de texto de sua preferência e faça algumas modificações. Ao salvar, seu aplicativo será atualizado automaticamente para refletir essas alterações — isso é possível graças ao [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+Quando quiser forçar uma recarga, por exemplo, para redefinir o estado do aplicativo, você pode realizar uma recarga completa:
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+- **Android**: Pressione a tecla <kbd>R</kbd> duas vezes ou selecione **"Reload"** no **Dev Menu** (Menu de Desenvolvimento), acessado via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) ou <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
+- **iOS**: Pressione <kbd>R</kbd> no Simulador do iOS.
 
-## Congratulations! :tada:
+## # Experiência Desenvolvida – Aplicativo de Filmes
 
-You've successfully run and modified your React Native App. :partying_face:
+Desenvolvi um aplicativo mobile de filmes utilizando React Native, JavaScript e TypeScript, com o objetivo de aprimorar conhecimentos no desenvolvimento de aplicações multiplataforma e integração com serviços externos por meio de APIs REST.
 
-### Now what?
+Durante o desenvolvimento, implementei uma interface moderna e responsiva, utilizando componentes nativos do React Native e gerenciamento de estado com React Hooks, proporcionando uma experiência de navegação fluida e dinâmica para o usuário.
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+O aplicativo realiza o consumo de uma API REST para obtenção de informações sobre filmes, exibindo dados como títulos, sinopses, avaliações, imagens e demais informações relevantes. Também desenvolvi funcionalidades de navegação entre telas, carregamento assíncrono de dados, tratamento de erros nas requisições e renderização dinâmica das informações recebidas da API.
 
-# Troubleshooting
+Além da lógica de negócio, organizei a estrutura do projeto seguindo boas práticas de desenvolvimento, com separação de responsabilidades, componentização da interface, reutilização de código e tipagem estática utilizando TypeScript, tornando a aplicação mais escalável, legível e de fácil manutenção.
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+## Tecnologias utilizadas
 
-# Learn More
+- React Native
+- JavaScript (ES6+)
+- TypeScript
+- React Hooks (useState e useEffect)
+- Consumo de API REST
+- Componentes nativos (View, Text, Image, FlatList, ScrollView e TouchableOpacity)
+- StyleSheet
+- Navegação entre telas (React Navigation)
+- Programação assíncrona com Fetch API ou Axios
+- Manipulação de estados e renderização condicional
+- Desenvolvimento de interfaces mobile responsivas
+- Organização de componentes e boas práticas de arquitetura
 
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+Esse projeto proporcionou experiência prática no desenvolvimento de aplicações móveis integradas a APIs REST, fortalecendo conhecimentos em React Native, TypeScript, consumo de serviços web, gerenciamento de estado, navegação entre telas, tratamento de dados assíncronos e construção de interfaces responsivas voltadas para uma melhor experiência do usuário.
